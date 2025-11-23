@@ -1,0 +1,16 @@
+Category,Region,total_revenue,total_ad_spend,total_transactions,return_on_ad_spend,cost_per_acquisition
+Books,North America,3823250.11,711853.77,6412,5.37,111.02
+Books,Asia,3677433.85,693136.89,6272,5.31,110.51
+Books,Europe,3694627.92,704879.92,6322,5.24,111.50
+Clothing,Asia,3692730.21,710182.68,6479,5.20,109.61
+Clothing,Europe,3656389.48,702617.59,6400,5.20,109.78
+Clothing,North America,3685779.57,710584.06,6399,5.19,111.05
+Home Appliances,Europe,3502678.30,699985.59,6399,5.00,109.39
+Home Appliances,Asia,3568283.18,723272.51,6539,4.93,110.61
+Toys,Asia,3749743.14,765690.58,6951,4.90,110.16
+Toys,Europe,3749051.27,764891.70,6952,4.90,110.02
+Toys,North America,3696048.05,758135.98,6861,4.88,110.50
+Home Appliances,North America,3488245.74,720060.12,6481,4.84,111.10
+Electronics,Europe,3796234.36,788583.99,7192,4.81,109.65
+Electronics,North America,3725905.14,787027.46,7110,4.73,110.69
+Electronics,Asia,3804680.75,806821.13,7231,4.72,111.58

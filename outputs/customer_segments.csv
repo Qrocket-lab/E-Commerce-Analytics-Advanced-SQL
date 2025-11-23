@@ -1,0 +1,3 @@
+customer_segment,distinct_customers,avg_segment_lifetime_revenue,avg_segment_aov,avg_days_between_purchases
+Top 10% (High Value),1987,5995.88,706.69,38.81
+Remaining 90% (Standard Value),17878,2784.07,522.57,59.48
